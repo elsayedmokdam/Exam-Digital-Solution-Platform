@@ -1,0 +1,47 @@
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .header-image {
+    margin: auto;
+  }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .dropdown-mega {
+    width: 75% !important;
+    margin-left: 30px;
+  }
+  .our-services p,
+  .technology-stack p {
+    width: 45%;
+    margin: auto;
+  }
+  .carousel-inner {
+    width: 75%;
+  }
+  .faq .container {
+    width: 60%;
+    margin: auto;
+  }
+  .contact .container article {
+    width: 50%;
+    margin: auto;
+  }
+  .col-xl-4 {
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 0;
+  }
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+}
