@@ -888,12 +888,12 @@ textarea:focus {
   -o-transform: translateY(-5px);
 }
 
-.radioes .col-md-4:has(input[type="radio"]:checked) label {
+.radioes .col-xl-4:has(input[type="radio"]:checked) label {
   border-color: var(--color-primary) !important;
   background-color: var(--color-orange-50);
 }
 
-.radioes .col-md-4:has(input[type="radio"]:checked) label h4 {
+.radioes .col-xl-4:has(input[type="radio"]:checked) label h4 {
   color: var(--color-primary);
 }
 
